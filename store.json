@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "07dcb240-efdc-4989-8488-aebf547b6571",
+      "name": "amir narouz ssad",
+      "username": "amir",
+      "email": "amirnarouz25@gmail.com",
+      "role": "customer",
+      "password": {
+        "salt": "313834767198bc53708d82ab08838ce2",
+        "hash": "7edbbeb53fdb18df03788f47318bbad5d36f1249824ca0c3c249a0e22cf6627b9805a41377166c0c99d09d3345037be9d5821a04f420902b21962711c973d602"
+      },
+      "createdAt": "2026-12-10T17:38:12.216Z"
+    }
+  ],
+  "appointments": []
+}
